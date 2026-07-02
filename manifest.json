@@ -1,0 +1,24 @@
+{
+  "name": "Punto de Venta Ropa PWA",
+  "short_name": "PV Ropa",
+  "description": "Sistema de ventas offline de prendas y tallas con exportación a Excel e impresión de tickets",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1e1b4b",
+  "theme_color": "#1e1b4b",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
